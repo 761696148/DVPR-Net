@@ -1,0 +1,17 @@
+numpy>=1.26,<3
+opencv-python>=4.10,<6
+Pillow>=10
+kornia>=0.8.1,<1
+loguru
+einops
+scipy
+timm>=1,<2
+tqdm
+albumentations
+h5py
+matplotlib
+wandb
+poselib>=2.0.4
+joblib
+yacs
+lightning-utilities>=0.11

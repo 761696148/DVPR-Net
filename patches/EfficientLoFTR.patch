@@ -1,0 +1,33 @@
+diff --git a/src/loftr/utils/fine_matching.py b/src/loftr/utils/fine_matching.py
+index 6adb6f8..7c447f3 100644
+--- a/src/loftr/utils/fine_matching.py
++++ b/src/loftr/utils/fine_matching.py
+@@ -4,7 +4,7 @@ import torch.nn as nn
+ import torch.nn.functional as F
+ 
+ from kornia.geometry.subpix import dsnt
+-from kornia.utils.grid import create_meshgrid
++from kornia.geometry import create_meshgrid
+ 
+ from loguru import logger
+ 
+@@ -153,4 +153,4 @@ class FineMatching(nn.Module):
+         data.update({
+             "mkpts0_c": mkpts0_f,
+             "mkpts1_c": mkpts1_f
+-        })
+\ No newline at end of file
++        })
+diff --git a/src/utils/misc.py b/src/utils/misc.py
+index 604b9bc..6f6383f 100644
+--- a/src/utils/misc.py
++++ b/src/utils/misc.py
+@@ -7,7 +7,7 @@ from itertools import chain
+ 
+ import torch
+ from yacs.config import CfgNode as CN
+-from pytorch_lightning.utilities import rank_zero_only
++from lightning_utilities.core.rank_zero import rank_zero_only
+ 
+ 
+ def lower_config(yacs_cfg):
